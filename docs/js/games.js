@@ -182,6 +182,11 @@ var GAMES = [
 		tags: ["Aventure", "Indé", "Exploration", "Protagoniste féminine", "Familial", "Relaxant", "Cartoonesque", "Nature", "Cozy"]
 	}
 }, {
+	name: "Alone With You",
+	onDisk: true, size: 0.306,
+	sources: ["LK", "EGS"],
+	date : "2026-11-10"
+}, {
 	name: "Amnesia: Rebirth",
 	onDisk: true, size: 19.65,
 	sources: ["LK", "EGS"],
@@ -1619,12 +1624,20 @@ var GAMES = [
 }, {
 	name: "Sonic Adventure DX",
 	date : "2026-08-09",
-	onDisk: true, size: 1.0,
+	onDisk: true, size: 1.114,
+	gog: {
+		genres: ["Horreur", "Aventure", "Survie"],
+		tags: ["Aventure", "Histoire Riche", "Atmosphère", "Protagoniste féminine", "Sombre", "Horreur", "Survie", "Fins multiples", "Gore", "Horreur et survie", "Horreur psychologique", "Surréaliste", "LGBTQ+"]
+	}
+}, {
+	name: "Sorry We're Closed",
+	date: "2026-11-10",
+	onDisk: true, size: 2.246,
 	gog: {
 		genres: [],
 		tags: []
 	}
-}, {
+},{
 	name: "Space Grunts", collection: "Space Grunts",
 	onDisk: true, size: 0.081,
 	date : "2026-08-26",
