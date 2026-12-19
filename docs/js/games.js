@@ -1158,6 +1158,14 @@ var GAMES = [
 		tags: ["Aventure", "Action", "Histoire Riche", "Superbe bande-son", "Monde Ouvert", "Troisième personne", "Mature", "Contenu à caractère sexuel", "Nudité", "Violent", "Gore", "Crime", "Noir"]
 	}
 }, {
+	name: "Mark of the Deep",
+	onDisk: false,
+	sources: ["EGS", "LK"],
+	gog: {
+		genres: ["Action","Aventure","Metroidvania"],
+		tags: ["Aventure", "Action", "Fantasy", "Histoire Riche", "Atmosphère", "Exploration", "Fins multiples", "Isométrique", "Metroidvania", "Souls-like", "Pirates"]
+	}	
+}, {
 	name: "Maytroid", fullname: "Maytroid. I swear it's a nice game too",
 	onDisk: true, size: 0.336,
 	date : "2026-08-09",
@@ -1321,7 +1329,7 @@ var GAMES = [
 		genres: ["TPP", "Horreur", "Aventure"],
 		tags: ["Aventure", "Classique", "Casse-tête", "Sombre", "Horreur", "Troisième personne", "Point & Click", "Nudité", "Gore", "Horreur psychologique", "LGBTQ+", "FMV"]
 	}
-},  {
+}, {
 	name: "Pine",
 	onDisk: true, size : 2.325,
 	date: "2026-08-17",
@@ -1329,6 +1337,10 @@ var GAMES = [
 		genres: ["Action","Aventure","Monde Ouvert"],
 		tags: ["Aventure", "Action", "Fantasy", "Histoire Riche", "Atmosphère", "Exploration", "Superbe bande-son", "Troisième personne", "Monde Ouvert", "Bac-à-sable", "Vous êtes le héro", "Nature"]
 	}
+}, {
+	name: "PlateUp!",
+	onDisk: false,
+	sources: ["EGS", "LK"],
 }, {
 	name: "Portal",
 	onDisk: true, size: 2.734,
@@ -1341,6 +1353,10 @@ var GAMES = [
 		genres: ["Action","FPP","Science fiction"],
 		tags: ["Action", "Histoire Riche", "Atmosphère", "Science fiction", "Exploration", "Science", "Première personne", "Superbe bande-son", "Horreur", "Monde Ouvert", "FPS", "Espace", "Infiltration", "Horreur et Survie", "Horreur psychologique"]
 	}
+}, {
+	name: "Priest Simulator: Vampire Show",
+	onDisk: false,
+	sources: ["EGS", "LK"],
 }, {
 	name: "Prince of Persia 2003", fullname: "Prince of Persia : Les Sables du temps", collection: "Prince of Persia",
 	onDisk: true, size: 1.396,
@@ -1673,6 +1689,14 @@ var GAMES = [
 	gog: {
 		genres: ["Tir", "Simulation", "Science fiction"],
 		tags: ["Science fiction", "Classique", "Simulation", "Science", "Espace", "Tir", "Vol"]
+	}
+}, {
+	name: "Strange Antiquities",
+	onDisk: false,
+	sources: ["LK", "EGS"],
+	gog: {
+		genres: ["Simulation","Aventure","Réflexion"],
+		tags: ["Aventure", "Indé", "Histoire Riche", "Casse-tête", "Simulation", "Casual", "Sombre", "Choix multiples", "Mystère", "Point&Click", "Relaxant", "Narratif", "Enquête-mystère", "Lovecraft", "Cozy"]
 	}
 }, {
 	name: "Submerged: Hidden Depths",
