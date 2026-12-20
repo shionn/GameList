@@ -1159,8 +1159,9 @@ var GAMES = [
 	}
 }, {
 	name: "Mark of the Deep",
-	onDisk: false,
+	onDisk: true, size: 3.193,
 	sources: ["EGS", "LK"],
+	date:  "2026-12-19",
 	gog: {
 		genres: ["Action","Aventure","Metroidvania"],
 		tags: ["Aventure", "Action", "Fantasy", "Histoire Riche", "Atmosphère", "Exploration", "Fins multiples", "Isométrique", "Metroidvania", "Souls-like", "Pirates"]
@@ -1339,7 +1340,8 @@ var GAMES = [
 	}
 }, {
 	name: "PlateUp!",
-	onDisk: false,
+	onDisk: true, size: 0.354,
+	date:  "2026-12-19",
 	sources: ["EGS", "LK"],
 }, {
 	name: "Portal",
@@ -1355,7 +1357,8 @@ var GAMES = [
 	}
 }, {
 	name: "Priest Simulator: Vampire Show",
-	onDisk: false,
+	onDisk: true, size: 13.519,
+	date:  "2026-12-19",
 	sources: ["EGS", "LK"],
 }, {
 	name: "Prince of Persia 2003", fullname: "Prince of Persia : Les Sables du temps", collection: "Prince of Persia",
@@ -1692,8 +1695,9 @@ var GAMES = [
 	}
 }, {
 	name: "Strange Antiquities",
-	onDisk: false,
+	onDisk: true, size: 0.951,
 	sources: ["LK", "EGS"],
+	date:  "2026-12-19",
 	gog: {
 		genres: ["Simulation","Aventure","Réflexion"],
 		tags: ["Aventure", "Indé", "Histoire Riche", "Casse-tête", "Simulation", "Casual", "Sombre", "Choix multiples", "Mystère", "Point&Click", "Relaxant", "Narratif", "Enquête-mystère", "Lovecraft", "Cozy"]
